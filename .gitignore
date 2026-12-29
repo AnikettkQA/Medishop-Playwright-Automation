@@ -1,0 +1,12 @@
+node_modules/
+allure-results/
+allure-report/
+allure-results*/
+playwright-report/
+test-results/
+videos/
+*.webm
+*.log
+.env
+.DS_Store
+cucumber-report.html
